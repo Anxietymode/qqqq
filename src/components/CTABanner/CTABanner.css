@@ -1,0 +1,34 @@
+.cta-section {
+  padding: 60px 20px;
+}
+
+.cta-box {
+  background-color: var(--color-light);
+  border-radius: 45px;
+  padding: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.cta-content {
+  max-width: 500px;
+}
+
+.cta-content h3 {
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 26px;
+}
+
+@media (max-width: 768px) {
+  .cta-box { padding: 40px 20px; text-align: center; }
+  .cta-illustration { display: none; }
+}

@@ -1,0 +1,95 @@
+{
+  "header": {
+    "about": "Biz haqimizda",
+    "services": "Xizmatlar",
+    "useCases": "Misollar",
+    "pricing": "Narxlar",
+    "blog": "Blog",
+    "requestQuote": "Narx so'rang"
+  },
+  "hero": {
+    "title": "Raqamli landshaftni muvaffaqiyatga boshqarish",
+    "desc": "Bizning raqamli marketing agentligimiz bizneslarning SEO, PPC, ijtimoiy tarmoq marketingi va kontent yaratish orqali onlaynda o'sishiga yordam beradi.",
+    "btn": "Konsultatsiya uchun yoziling"
+  },
+  "logos": ["Amazon", "Dribbble", "HubSpot", "Notion", "Netflix", "Zoom"],
+  "services": {
+    "title": "Xizmatlar",
+    "desc": "Biz bizneslarning onlaynda o'sishiga yordam beradigan turli xizmatlarni taklif qilamiz:",
+    "items": [
+      { "title1": "Qidiruv tizimi", "title2": "optimizatsiya" },
+      { "title1": "Klik uchun", "title2": "to'lov" },
+      { "title1": "Ijtimoiy tarmoq", "title2": "marketingi" },
+      { "title1": "Email", "title2": "marketing" },
+      { "title1": "Kontent", "title2": "yaratish" },
+      { "title1": "Tahlil va", "title2": "kuzatish" }
+    ],
+    "learnMore": "Batafsil"
+  },
+  "cta": {
+    "title": "Keling natijalarga erishamiz",
+    "desc": "Bizning raqamli marketing xizmatlarimiz biznesingiz qanday o'sishiga yordam berishi haqida bugun biz bilan bog'laning.",
+    "btn": "Bepul taklif oling"
+  },
+  "cases": {
+    "title": "Misollar",
+    "desc": "Bizning raqamli marketing muvaffaqiyatimizning haqiqiy misollarini o'rganing",
+    "items": [
+      "Mahalliy restoran uchun biz maqsadli PPC kampaniyasini o'tkazdik, natijada veb-sayt trafigi 50% va sotish 20% o'sdi.",
+      "B2B kompaniyasi uchun biz SEO strategiyasini ishlab chiqdik, organik trafigni 200% ga oshirdi va 500+ yangi lead yaratdi.",
+      "Milliy chakana tarmoq uchun biz ijtimoiy tarmoq marketing kampaniyasini yaratdik, obunachilarni 25% ga va onlayn sotishni 15% ga oshirdik."
+    ],
+    "learnMore": "Batafsil"
+  },
+  "process": {
+    "title": "Ish jarayonimiz",
+    "desc": "Biznes maqsadlaringizga erishish uchun qadam-badam qo'llanma",
+    "steps": [
+      { "title": "Konsultatsiya", "content": "Dastlabki konsultatsiyada biznes maqsadlaringiz, maqsadli auditoriya va joriy marketing harakatlaringizni muhokama qilamiz..." },
+      { "title": "Tadqiqot va strategiya ishlab chiqish", "content": "Batafsil tadqiqot va strategiya bosqichi..." },
+      { "title": "Amalga oshirish", "content": "Strategiyani amalga oshirish..." },
+      { "title": "Monitoring va optimizatsiya", "content": "Taraqqiyotni kuzatish va tuzatishlar kiritish..." },
+      { "title": "Hisobot va kommunikatsiya", "content": "Har bir qadamda sizni xabardor qilib turamiz..." },
+      { "title": "Doimiy yaxshilanish", "content": "ROI ni oshirish yo'llarini doimo qidiramiz..." }
+    ]
+  },
+  "team": {
+    "title": "Jamoa",
+    "desc": "Muvaffaqiyatli raqamli marketing strategiyalarimiz ortidagi malakali va tajribali jamoa bilan tanishing.",
+    "seeAll": "Butun jamoa",
+    "members": [
+      { "name": "Jon Smith", "role": "Bosh direktor va asoschisi", "exp": "10+ yillik raqamli marketing tajribasi. SEO, PPC va kontent strategiyasida ekspertiza" },
+      { "name": "Jeyn Dou", "role": "Operatsiyalar direktori", "exp": "7+ yillik loyiha boshqarish va jamoa rahbarligi tajribasi. Kuchli tashkilotchilik va kommunikatsiya ko'nikmalari" },
+      { "name": "Maykl Braun", "role": "Katta SEO mutaxassisi", "exp": "5+ yillik SEO va kontent yaratish tajribasi. Kalit so'zlar tadqiqoti va on-page optimizatsiyada malakali" },
+      { "name": "Emili Jonson", "role": "PPC menejeri", "exp": "3+ yillik pullik qidiruv reklamasi tajribasi. Kampaniyalarni boshqarish va samaradorlikni tahlil qilish" },
+      { "name": "Bryan Uilyams", "role": "Ijtimoiy tarmoq mutaxassisi", "exp": "4+ yillik ijtimoiy tarmoq marketingi tajribasi. Qiziqarli kontent yaratish va jamiyalarni boshqarish" },
+      { "name": "Sara Kim", "role": "Kontent muallifi", "exp": "2+ yillik yozish va tahrir qilish tajribasi. Turli kanallar uchun kontent yaratish" }
+    ]
+  },
+  "testimonials": {
+    "title": "Sharhlar",
+    "desc": "Bizning mamnun mijozlarimizdan eshiting: raqamli marketing xizmatlarimiz haqida bilib oling",
+    "items": [
+      { "text": "Biz Positivus bilan bir yildan beri ishlaymiz va veb-sayt trafigi va leadlarda sezilarli o'sishni ko'rdik...", "author": "Jon Smith", "role": "XYZ Corp marketing direktori" },
+      { "text": "Positivus bizning onlayn mavjudligimizni to'liq o'zgartirdi. Ularning jamoasi fidoyi, javobgar va juda iste'dodli.", "author": "Sara Konnor", "role": "Skynet bosh direktori" }
+    ]
+  },
+  "contact": {
+    "title": "Biz bilan bog'laning",
+    "desc": "Raqamli marketing ehtiyojlaringizni muhokama qilaylik",
+    "sayHi": "Salom ayting",
+    "getQuote": "Narx oling",
+    "name": "Ism",
+    "email": "Elektron pochta",
+    "message": "Xabar",
+    "send": "Xabar yuborish"
+  },
+  "footer": {
+    "email": "Email: info@positivus.com",
+    "phone": "Telefon: 555-567-8901",
+    "address": "Manzil: 1234 Main St, Moonbeam City, Stardust 12345",
+    "subscribe": "Yangiliklarga obuna bo'ling",
+    "privacy": "Maxfiylik siyosati",
+    "rights": "Barcha huquqlar himoyalangan."
+  }
+}
