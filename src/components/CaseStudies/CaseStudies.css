@@ -45,11 +45,28 @@
 @media (max-width: 992px) {
   .case-studies-card {
     flex-direction: column;
+    align-items: stretch;
     padding: 40px 30px;
-    gap: 40px;
+    gap: 32px;
   }
   .case-divider {
     width: 100%;
     height: 1px;
+  }
+}
+
+@media (max-width: 480px) {
+  .case-studies-card {
+    padding: 32px 24px;
+    border-radius: 32px;
+    gap: 24px;
+  }
+
+  .case-item p {
+    font-size: 16px;
+  }
+
+  .case-link {
+    font-size: 17px;
   }
 }

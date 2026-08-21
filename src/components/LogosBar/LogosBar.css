@@ -14,3 +14,16 @@
   font-weight: 700;
   letter-spacing: -1px;
 }
+
+@media (max-width: 992px) {
+  .logos-bar {
+    justify-content: center;
+    gap: 20px 36px;
+    padding-top: 10px;
+    padding-bottom: 40px;
+  }
+
+  .logo-item {
+    font-size: 18px;
+  }
+}

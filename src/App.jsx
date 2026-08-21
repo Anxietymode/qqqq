@@ -15,7 +15,7 @@ import Footer from './components/Footer/Footer';
 function App() {
   return (
     <LanguageProvider>
-      <div className="app-wrapper">
+      <div className="app-wrapper" id="top">
         <Header />
         <main>
           <Hero />

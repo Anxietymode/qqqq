@@ -81,6 +81,8 @@
 }
 
 .newsletter-box input {
+  flex: 1;
+  min-width: 180px;
   padding: 18px 25px;
   border-radius: 14px;
   border: 1px solid var(--color-white);
@@ -123,8 +125,59 @@
     gap: 30px;
     text-align: center;
   }
+  .footer-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 12px;
+  }
   .newsletter-box {
     flex-direction: column;
     width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-container {
+    padding: 0 16px 32px 16px;
+  }
+
+  .footer-content {
+    padding: 40px 24px;
+    border-radius: 32px 32px 0 0;
+  }
+
+  .footer-logo {
+    font-size: 26px;
+  }
+
+  .footer-nav a {
+    font-size: 16px;
+  }
+
+  .footer-contact p {
+    font-size: 16px;
+  }
+
+  .newsletter-box {
+    padding: 20px;
+  }
+
+  .newsletter-box input {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 16px;
+  }
+
+  .newsletter-box button {
+    padding: 14px 20px;
+    font-size: 16px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    text-align: center;
+    font-size: 15px;
   }
 }

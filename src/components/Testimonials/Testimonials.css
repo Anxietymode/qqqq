@@ -74,3 +74,49 @@
 .dot.active {
   background-color: var(--color-lime);
 }
+
+@media (max-width: 768px) {
+  .testimonials-section { padding: 48px 16px; }
+
+  .slider-container {
+    padding: 40px 20px;
+    border-radius: 32px;
+  }
+
+  .bubble {
+    padding: 24px;
+    border-radius: 20px;
+    border-bottom-left-radius: 0;
+  }
+
+  .bubble p {
+    font-size: 16px;
+  }
+
+  .author-info {
+    margin-left: 16px;
+  }
+
+  .author-info h4 {
+    font-size: 18px;
+  }
+
+  .slider-controls {
+    margin-top: 32px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slider-controls {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .dots {
+    order: -1;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+}

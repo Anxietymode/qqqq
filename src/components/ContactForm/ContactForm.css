@@ -98,7 +98,60 @@
   object-fit: contain;
 }
 
-@media (max-width: 768px) {
-  .contact-wrapper { padding: 40px 20px; }
-  .contact-illustration { display: none; }
+@media (max-width: 1200px) {
+  .contact-wrapper img {
+    display: none;
+  }
+
+  .contact-wrapper {
+    padding: 60px;
+  }
+}
+
+@media (max-width: 992px) {
+  .contact-wrapper {
+    padding: 48px 40px;
+    border-radius: 32px;
+  }
+
+  .contact-section {
+    padding: 48px 16px;
+  }
+}
+
+@media (max-width: 576px) {
+  .contact-wrapper {
+    padding: 28px 20px;
+  }
+
+  .radio-group {
+    gap: 16px 24px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+  }
+
+  .radio-label {
+    font-size: 16px;
+  }
+
+  .custom-radio {
+    width: 22px;
+    height: 22px;
+  }
+
+  .radio-label input:checked + .custom-radio::after {
+    width: 12px;
+    height: 12px;
+  }
+
+  .input-group input,
+  .input-group textarea {
+    padding: 14px 18px;
+    font-size: 16px;
+  }
+
+  .btn-submit {
+    padding: 16px;
+    font-size: 17px;
+  }
 }

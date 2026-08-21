@@ -28,7 +28,14 @@
   margin-bottom: 26px;
 }
 
-@media (max-width: 768px) {
-  .cta-box { padding: 40px 20px; text-align: center; }
+@media (max-width: 992px) {
+  .cta-box { padding: 40px; }
   .cta-illustration { display: none; }
+}
+
+@media (max-width: 768px) {
+  .cta-section { padding: 32px 16px; }
+  .cta-box { padding: 36px 24px; border-radius: 32px; }
+  .cta-content h3 { font-size: 24px; }
+  .cta-content p { font-size: 16px; }
 }

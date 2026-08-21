@@ -67,8 +67,12 @@
 }
 
 @media (max-width: 768px) {
-  .accordion-item { padding: 20px 30px; }
+  .process-section { padding: 48px 16px; }
+  .accordion-item { padding: 20px 24px; border-radius: 28px; margin-bottom: 14px; }
   .step-num { font-size: 40px; }
-  .accordion-title-wrap h3 { font-size: 20px; }
-  .toggle-btn { width: 40px; height: 40px; font-size: 24px; }
+  .accordion-title-wrap { gap: 14px; }
+  .accordion-title-wrap h3 { font-size: 18px; max-width: 200px; }
+  .toggle-btn { width: 36px; height: 36px; min-width: 36px; font-size: 22px; }
+  .accordion-content { margin-top: 20px; }
+  .accordion-content p { font-size: 15px; }
 }

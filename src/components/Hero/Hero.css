@@ -50,9 +50,17 @@
 
 @media (max-width: 992px) {
   .hero {
-    flex-direction: column;
+    flex-direction: column-reverse;
     text-align: center;
+    padding: 24px 20px 48px;
+    gap: 32px;
   }
-  .hero h1 { font-size: 40px; }
+  .hero h1 { font-size: 40px; margin-bottom: 20px; }
+  .hero p { font-size: 18px; margin-bottom: 28px; }
   .hero-content { max-width: 100%; }
+}
+
+@media (max-width: 576px) {
+  .hero h1 { font-size: 34px; }
+  .hero p { font-size: 16px; }
 }
